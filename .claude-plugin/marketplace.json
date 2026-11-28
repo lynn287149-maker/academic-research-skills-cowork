@@ -1,0 +1,17 @@
+{
+  "name": "academic-research-skills-cowork",
+  "owner": {
+    "name": "lynn287149-maker",
+    "url": "https://github.com/lynn287149-maker"
+  },
+  "description": "Cowork build of Academic Research Skills (ARS) v3.24.5 by Cheng-I Wu.",
+  "plugins": [
+    {
+      "name": "academic-research-skills",
+      "source": "./",
+      "description": "ARS for Claude Cowork: 5 skills, 35 modes, 16 /ars-* shortcuts, Material Passport pipeline, deterministic citation and integrity checks. Repackaged for the Cowork runtime (see COWORK_ADAPTATION.md).",
+      "version": "3.24.5-cowork.1",
+      "license": "CC-BY-NC-4.0"
+    }
+  ]
+}
